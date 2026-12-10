@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/JorisJonkers-dev/tally/compare/v0.8.0...v0.8.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update serde_json to 1.0.157 for RUSTSEC-2026-0649, -0650 and -0659 ([#25](https://github.com/JorisJonkers-dev/tally/issues/25)) ([5c80b13](https://github.com/JorisJonkers-dev/tally/commit/5c80b13b661c318fccd5f5ad7686537438769584))
+
 ## [0.8.0](https://github.com/JorisJonkers-dev/tally/compare/v0.7.0...v0.8.0) (2026-11-25)
 
 
